@@ -1,0 +1,519 @@
+:root {
+    --red: #e11b1b;
+    --grey: #f3f3f3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    overflow-x: hidden;
+}
+
+
+.app-bar {
+    background-color: var(--red);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-radius: 0 0 24px 24px;
+    min-height: 105px;
+}
+
+.close-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: white;
+    color: var(--red);
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.app-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.app-center img {
+    height: 40px;
+    object-fit: contain;
+}
+
+.app-center p {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.mascot {
+      height: 80px;
+      width: 80px;
+     object-fit: contain;  
+}
+
+.app-bar p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.wing {
+   height: 30px;
+   background-image: url(images/kababjeesfriedchicken.webp);
+   background-repeat: repeat-x;
+   background-size: auto 100%;
+}
+
+.header {
+    display: flex;
+    background-color: var(--grey);
+    border-radius: 40px;
+    margin: 16px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 8px 10px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.pin {
+    color: var(--red);
+    font-size: 20px;
+}
+
+.loc-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.loc-text small {
+    font-size: 12px;
+}
+
+.logo {
+    height: 110px;
+    margin-top: -50px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-btn {
+    background: #fde0e0;
+    color: var(--red);
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.contact {
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    text-align: left;
+}
+
+.contact small {
+    font-size: 14px;
+}
+
+.contact b {
+    font-size: 12px;
+}
+
+.contact-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart {
+    height: 50px;
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+.complaint {
+    margin: 0;
+    /* width: 60%; */
+    /* margin: 16px auto; */
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    background: white;
+}
+
+.complaint h3 {
+    font-size: 14px;
+}
+
+.complaint p {
+    font-size: 10px;
+}
+
+.categories {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 8px 16px;
+}
+
+.categories a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-shrink: 0;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: var(--red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.categories img {
+    height: 45px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    margin: 16px;
+    border: 1px solid #ccc;
+    border-radius: 49px;
+    padding: 6px;
+}
+
+.search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+
+.search button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--red);
+    color: white;
+    border: none;
+}
+
+.title-img {
+    width: 100%;
+    margin: 24px 0;
+}
+
+/* PRODUCT CARDS - FLEXBOX */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 2%;
+    padding: 0 16px;
+    align-items: stretch;
+}
+
+
+.card {
+    position: relative;
+    width: 23%;
+    border: 1px solid var(--red);
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+
+ .card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+} 
+
+.card h3 {
+    margin: 10px 0 6px;
+}
+
+.card p {
+    color: #3c3c3c;
+    font-size: 14px;
+    flex: 1;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.price {
+    font-family: "BBH Hegarty", sans-serif;
+}
+
+.add {
+    background: var(--red);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+/* APP PROMO */
+.app-promo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--red);
+    color: white;
+    margin: 40px 16px;
+    padding: 30px;
+    border-radius: 24px;
+    gap: 20px;
+}
+
+.promo-text {
+    width: 45%;
+}
+
+.promo-text h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.promo-text p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.store-btns {
+    display: flex;
+    gap: 12px;
+}
+
+.store-btns button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    min-width: 150px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.store-btns i {
+    font-size: 26px;
+}
+
+.store-btns small {
+    display: block;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.store-btns b {
+    font-size: 16px;
+}
+
+.promo-text h1 {
+    font-family: "BBH Hegarty", sans-serif;
+    text-transform: uppercase;
+}
+
+.promo-imgs {
+    position: relative;
+    width: 50%;
+    height: 280px;
+}
+
+.promo-imgs img {
+    position: absolute;
+    bottom: 0;
+    object-fit: contain;
+}
+
+.promo-imgs img:first-child {
+    height: 100%;
+    right: 4%;
+}
+
+.promo-imgs img:last-child {
+    height: 135%;
+    right: 32%;
+    bottom: -10px;
+}
+
+/* ABOUT TEXT */
+.about {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    font-size: 16px;
+    color: #3c3c3c;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 40px 5%;
+}
+
+.footer-logo {
+    height: 120px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border-left: 1px solid #ccc;
+    padding-left: 40px;
+    font-size: 16px;
+}
+
+.footer-col h4 {
+    font-size: 20px;
+}
+
+.footer-col i {
+    color: var(--red);
+}
+
+.footer-col a {
+    color: #3c3c3c;
+    text-decoration: none;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+    color: var(--red);
+    font-size: 18px;
+}
+
+.footer-banner {
+    width: 100%;
+    display: block;
+}
+
+.bottom-bar {
+    background-color: var(--red);
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.search-fab,
+.top-fab {
+    position: fixed;
+    bottom: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    background: var(--red);
+    color: white;
+    border: none;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.search-fab {
+    left: 20px;
+}
+
+.top-fab {
+    right: 20px;
+}
+
+.bottom-bar {
+    padding: 14px;
+    font-size: 14px;
+}
+
+.bottom-bar a {
+    color: white;
+}
+
