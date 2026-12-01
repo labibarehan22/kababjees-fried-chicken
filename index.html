@@ -10,8 +10,10 @@
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=BBH+Hegarty&display=swap"
-        rel="stylesheet">
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=BBH+Hegarty&display=swap"
+        rel="stylesheet"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="design.css">
     <link rel="stylesheet" href="responsive.css">
@@ -71,7 +73,7 @@
     </div>
 
     <img src="images/banner.webp" alt="Mandi" class="banner">
-
+    <!-- NAVBAAR -->
     <nav class="categories">
         <a href="#arabic"><img src="images/delicacies.webp" alt="">Arabic <br>Delicacies</a>
         <a href="#sando"><img src="images/san.webp" alt="">Sando</a>
@@ -89,12 +91,41 @@
         <a href="#fishtastic"><img src="images/itsfishtastic.webp" alt="">It's <br>Fishtastic</a>
         <a href="#ice"><img src="images/ice.webp" alt="">Ice cream <br>Shakes</a>
     </nav>
-
+    <!-- SEARCH BAR -->
     <div class="search">
         <input type="text" placeholder="Search for HONEY MUSTARD WINGS..">
         <button><i class="fa-solid fa-arrow-right-long"></i></button>
     </div>
 
+    <!-- POPULAR ITEMS -->
+    <section class="popular">
+        <h2><i class="fa-solid fa-fire"></i> Popular <span>Items</span></h2>
+        <br>
+        <p>Most Ordered Right Now</p>
+        <br>
+
+        <div class="popular-cards">
+            <div class="p-card">
+                <img src="images/flavor craver.webp" alt="Flavor Craver">
+                <h3>Flavor Craver</h3>
+                <div class="p-bottom">
+                    <span>Rs. 1050</span>
+                    <button>+</button>
+                </div>
+            </div>
+
+            <div class="p-card">
+                <img src="images/ulimate crunch feast.webp" alt="Ultimate Crunch Feast">
+                <h3>Ultimate Crunch Feast</h3>
+                <div class="p-bottom">
+                    <span>Rs. 1560</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARABIC CARD SECTION -->
     <section class="menu" id="arabic">
         <img src="images/arabic.webp" alt="Arabic Delicacies" class="title-img">
 
@@ -213,7 +244,7 @@
         </div> <!-- cards close -->
     </section>
 
-    <section class="menu">
+    <section class="menu" id="exclusive">
         <img src="images/exclusivebanner.webp" alt="Exclusive" class="title-img">
 
         <div class="cards">
@@ -428,6 +459,7 @@
             <!-- LAST CARD EXCLUSIVE-->
 
             <div class="card">
+                <span class="badge">New Arrival</span>
                 <img src="images/sirachawrap.webp" alt="">
 
                 <h3>Siracha Wrap</h3>
@@ -446,6 +478,8 @@
         <div class="cards">
             <!-- FIRST CARD MEAL DEALS -->
             <div class="card">
+                <span class="badge">Best Sellers</span>
+
                 <img src="images/2piecemealdeal.webp" alt="">
 
                 <h3>2 Piece Meal Deal</h3>
@@ -533,6 +567,8 @@
             <!-- LAST CARD MEAL DEALS-->
 
             <div class="card">
+                <span class="badge">Best Sellers</span>
+
                 <img src="images/combodeal.webp" alt="">
 
                 <h3>2Pcs COMBO DEAL</h3>
@@ -833,7 +869,9 @@
 
             <!-- SECOND CARD BURGER DEALS -->
             <div class="card">
-                <img src="images/crunch.webp" alt="">
+                <span class="badge">New Arrival</span>
+
+                <img src="images/cc.webp" alt="">
 
                 <h3>Chick N' Crunch Burger + Drink</h3>
 
@@ -865,6 +903,8 @@
 
             <!-- FOURTH CARD BURGER DEALS -->
             <div class="card">
+                <span class="badge">Best Sellers</span>
+
                 <img src="images/zengaburger.webp" alt="">
 
                 <h3>Zenga Burger</h3>
@@ -897,6 +937,8 @@
 
             <!-- SIXTH CARD BURGER DEALS -->
             <div class="card">
+                <span class="badge">New Arrival</span>
+
                 <img src="images/sirachaburger.webp" alt="">
 
                 <h3>SIRACHA BURGER</h3>
@@ -947,6 +989,8 @@
             <!-- LAST CARD EXCLUSIVE-->
 
             <div class="card">
+                <span class="badge">New Arrival</span>
+
                 <img src="images/majestycombo.webp" alt="">
 
                 <h3>Majesty Combo</h3>
@@ -1476,11 +1520,11 @@
                             Play</b></span></button>
             </div>
         </div>
-    
-            <div class="promo-imgs">
-                <img src="images/lastbanner.webp" alt="Kababjees">
-                <img src="images/mobile.webp" alt="">
-            </div>
+
+        <div class="promo-imgs">
+            <img src="images/lastbanner.webp" alt="Kababjees">
+            <img src="images/mobile.webp" alt="">
+        </div>
     </section>
 
     <section class="about">
@@ -1534,7 +1578,7 @@
     <img src="images/footerbannner.webp" alt="" class="footer-banner">
 
     <div class="bottom-bar">
-        <p>indolj FROM keenu | <a href="#"> PRIVACY POLICY</a> | <a href="#"> FAQS</a></p>
+        <p>indolj &nbsp; FROM &nbsp; keenu |&nbsp; <a href="#"> &nbsp; PRIVACY POLICY</a> | &nbsp; <a href="#"> FAQS</a></p>
     </div>
 
     <button class="search-fab"><i class="fa-solid fa-magnifying-glass"></i></button>
